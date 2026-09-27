@@ -18,7 +18,7 @@ If you want to load a new Bitmap with a particular zoom/pan state (let's say the
 	mImageView2.setImageBitmap( bitmap, matrix );
 
 
-# underhanded
+# positconf2025
 
 The initial display state can be set, using `public void setDisplayType( DisplayType type )`, as:
 
